@@ -177,8 +177,14 @@ export const projects: ProjectEntry[] = [
   {
     id: 'harina-y-flor',
     link: 'https://laura-m-stack.github.io/harina-y-flor/',
-    image: 'projects/harina-y-flor.webp',
+    image: 'projects/harina-y-flor.webp?v=2',
     tech: ['Astro', 'TypeScript', 'Vitest', 'GitHub Actions']
+  },
+  {
+    id: 'pistacho',
+    link: 'https://laura-m-stack.github.io/pistacho/',
+    image: 'projects/pistacho.webp',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Actions']
   },
   {
     id: 'anden9-travel',

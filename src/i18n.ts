@@ -304,7 +304,13 @@ export const translations = {
                 name: 'Harina & Flor — Bakery',
                 role: 'Designer & Front End Developer',
                 description:
-                    'Cottagecore site for a fictional neighborhood bakery in Buenos Aires: a weekly table of what comes out of the oven each day, an "open now" status calculated in Buenos Aires time and a cake configurator with live pricing, minimum notice, closed-day rules and pickup slots that depend on the day. Built with Astro and TypeScript; the date and pricing logic is separated from the DOM and covered by 39 unit tests. Illustrations are hand-written SVG.'
+                    'Cottagecore site for a fictional neighborhood bakery in Buenos Aires: a weekly table of what comes out of the oven each day, an "open now" status calculated in Buenos Aires time and a cake configurator with live pricing, minimum notice, closed-day rules and pickup slots that depend on the day. Built with Astro and TypeScript; the date and pricing logic is separated from the DOM and covered by 44 unit tests. Real photos, with hand-written SVG illustrations as a fallback if they fail to load.'
+            },
+            'pistacho': {
+                name: 'Pistacho — Ice Cream & Coffee Shop',
+                role: 'Designer & Front End Developer',
+                description:
+                    'Retro site for a fictional neighborhood ice cream and coffee shop, with layered parallax that respects reduced-motion settings, a flavor catalog with search and sold-out states, an "open now" status in Buenos Aires time and a pickup order form with flavor limits by size, extras and available pickup slots. Real photos fall back to illustrations if they fail to load. Plain HTML, CSS and JavaScript with no dependencies; the schedule, order and parallax logic is separated from the DOM and covered by 38 tests on the native Node runner.'
             },
             'ruido-sur': {
                 name: 'Ruido Sur — Record Label',
@@ -658,7 +664,13 @@ export const translations = {
                 name: 'Harina & Flor — Panadería',
                 role: 'Diseñadora y Desarrolladora Front End',
                 description:
-                    'Sitio cottagecore para una panadería de barrio ficticia de Buenos Aires: tabla semanal de lo que sale del horno cada día, estado «abierto ahora» calculado en hora de Buenos Aires y un configurador de tortas con precio en vivo, anticipación mínima, días cerrados y horarios de retiro según el día. Hecho con Astro y TypeScript; la lógica de fechas y precios está separada del DOM y cubierta por 39 tests unitarios. Las ilustraciones son SVG escritos a mano.'
+                    'Sitio cottagecore para una panadería de barrio ficticia de Buenos Aires: tabla semanal de lo que sale del horno cada día, estado «abierto ahora» calculado en hora de Buenos Aires y un configurador de tortas con precio en vivo, anticipación mínima, días cerrados y horarios de retiro según el día. Hecho con Astro y TypeScript; la lógica de fechas y precios está separada del DOM y cubierta por 44 tests unitarios. Las fotos son reales, con ilustraciones SVG escritas a mano como respaldo si no cargan.'
+            },
+            'pistacho': {
+                name: 'Pistacho — Heladería y cafetería',
+                role: 'Diseñadora y Desarrolladora Front End',
+                description:
+                    'Sitio retro para una heladería y cafetería de barrio ficticia, con parallax por capas que respeta la preferencia de movimiento reducido, catálogo de sabores con buscador y estado agotado, estado «abierto ahora» en hora de Buenos Aires y un pedido para retirar con límite de sabores según el tamaño, extras y horarios de retiro disponibles. Si una foto no carga, aparece una ilustración. HTML, CSS y JavaScript puros, sin dependencias; la lógica de horarios, pedido y parallax está separada del DOM y cubierta por 38 tests sobre el runner nativo de Node.'
             },
             'ruido-sur': {
                 name: 'Ruido Sur — Sello discográfico',
