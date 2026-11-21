@@ -264,6 +264,12 @@ export const translations = {
                 description:
                     'Demo of custom internal software for a fictional veterinary clinic: a daily dashboard, patient records, a clash-free appointment schedule, vaccine reminders with a ready-to-send message for the owner, and supplies with low-stock and expiry alerts. Data stays in the browser. Built with React and TypeScript; the scheduling, vaccine and stock rules are unit-tested.'
             },
+            'bazar-norte': {
+                name: 'Bazar Norte — Mercado Libre Seller Dashboard',
+                role: 'Designer & Front End Developer',
+                description:
+                    'Demo of a custom management dashboard for a fictional Mercado Libre seller of home and hardware goods: what is really left from each sale after cost, commission, taxes and shipping, suggested prices that keep up with inflation, stock with an early warning before you run out, and the day\'s shipments. Sample data stays in the browser. Built with React and TypeScript; the margin, pricing and stock rules are unit-tested.'
+            },
             'pipa': {
                 name: 'Pipa — Learning App for Kids',
                 role: 'Designer & Front End Developer',
@@ -276,11 +282,23 @@ export const translations = {
                 description:
                     'Light aurora-style landing page for a fictional meeting-notes tool. The live demo reads a pasted transcript and extracts decisions, tasks with owner and due date, and a Markdown export, all in the browser. It is rule-based, not AI, and says so on the page. Built with React, TypeScript and Tailwind CSS; the text analysis is covered by 42 unit tests.'
             },
+            'trama': {
+                name: 'Trama — Clothing Store',
+                role: 'Designer & Front End Developer',
+                description:
+                    'Editorial-style store for a fictional clothing label: sizes with their own stock (sold-out sizes are crossed out), low-stock warnings, a size guide, a shipping estimate by postcode and a slide-in cart that survives a reload. Plain HTML, CSS and JavaScript with no dependencies; the cart, stock and shipping logic is separated from the DOM and unit-tested.'
+            },
+            'manada': {
+                name: 'Manada — Pet Shop',
+                role: 'Designer & Front End Developer',
+                description:
+                    'Material-style store for a fictional pet shop, with dark mode, variants that carry their own price and stock, a monthly subscription with 10% off, a calculator that estimates the daily ration and how long a bag lasts, and a shipping estimate by postcode. Plain HTML, CSS and JavaScript with no dependencies; the store and ration logic is unit-tested.'
+            },
             'casa-koi': {
                 name: 'Casa Koi — Tea & Ceramics',
                 role: 'Designer & Front End Developer',
                 description:
-                    'Japandi-style store for a fictional tea and ceramics shop, with category filters and a slide-in cart that keeps quantities, applies free shipping above a threshold and survives a reload. Plain HTML, CSS and JavaScript with no dependencies; the cart logic is separated from the DOM and unit-tested. Product illustrations are hand-written SVG.'
+                    'Japandi-style store for a fictional tea and ceramics shop, with category filters and a slide-in cart that keeps quantities, applies free shipping above a threshold and survives a reload. Product photos fall back to hand-written SVG illustrations if they fail to load. Plain HTML, CSS and JavaScript with no dependencies; the cart logic is separated from the DOM and unit-tested.'
             },
             'harina-y-flor': {
                 name: 'Harina & Flor — Bakery',
@@ -600,6 +618,12 @@ export const translations = {
                 description:
                     'Demo de software de gestión a medida para una clínica veterinaria ficticia: panel del día, fichas de pacientes, agenda sin choques de horario, avisos de vacunas con el mensaje listo para el tutor e insumos con alertas de stock y vencimiento. Los datos quedan en el navegador. Hecha con React y TypeScript; las reglas de agenda, vacunas y stock tienen tests unitarios.'
             },
+            'bazar-norte': {
+                name: 'Bazar Norte — Panel para vendedores de Mercado Libre',
+                role: 'Diseñadora y Desarrolladora Front End',
+                description:
+                    'Demo de panel de gestión a medida para un vendedor ficticio de Mercado Libre de hogar y ferretería: cuánto queda realmente de cada venta después de costo, comisión, impuestos y envío, precios sugeridos que acompañan la inflación, stock con aviso antes de quedarse sin mercadería y los despachos del día. Los datos de ejemplo quedan en el navegador. Hecho con React y TypeScript; las reglas de margen, precios y stock tienen tests unitarios.'
+            },
             'pipa': {
                 name: 'Pipa — App para aprender jugando',
                 role: 'Diseñadora y Desarrolladora Front End',
@@ -612,11 +636,23 @@ export const translations = {
                 description:
                     'Landing de estilo aurora clara para una herramienta ficticia de notas de reuniones. La demo en vivo lee una transcripción pegada y extrae decisiones, tareas con responsable y fecha, y una exportación a Markdown, todo en el navegador. Funciona con reglas, no con IA, y la página lo aclara. Hecha en React, TypeScript y Tailwind CSS; el análisis de texto tiene 42 tests unitarios.'
             },
+            'trama': {
+                name: 'Trama — Tienda de ropa',
+                role: 'Diseñadora y Desarrolladora Front End',
+                description:
+                    'Tienda de estilo editorial para una marca de ropa ficticia: talles con stock propio (los agotados se tachan), aviso de últimas unidades, guía de talles, cálculo de envío por código postal y un carrito lateral que sobrevive a una recarga. HTML, CSS y JavaScript puros, sin dependencias; la lógica del carrito, el stock y el envío está separada del DOM y tiene tests unitarios.'
+            },
+            'manada': {
+                name: 'Manada — Tienda de mascotas',
+                role: 'Diseñadora y Desarrolladora Front End',
+                description:
+                    'Tienda de estilo Material para un pet shop ficticio, con modo oscuro, variantes con precio y stock propios, suscripción mensual con 10% de descuento, una calculadora que estima la ración diaria y cuánto dura una bolsa, y envío calculado por código postal. HTML, CSS y JavaScript puros, sin dependencias; la lógica de la tienda y de la ración tiene tests unitarios.'
+            },
             'casa-koi': {
                 name: 'Casa Koi — Té y cerámica',
                 role: 'Diseñadora y Desarrolladora Front End',
                 description:
-                    'Tienda de estilo Japandi para un negocio ficticio de té y cerámica, con filtros por categoría y un carrito lateral que conserva las cantidades, aplica envío gratis desde un monto y sobrevive a una recarga. HTML, CSS y JavaScript puros, sin dependencias; la lógica del carrito está separada del DOM y tiene tests unitarios. Las ilustraciones de los productos son SVG escritos a mano.'
+                    'Tienda de estilo Japandi para un negocio ficticio de té y cerámica, con filtros por categoría y un carrito lateral que conserva las cantidades, aplica envío gratis desde un monto y sobrevive a una recarga. Si una foto de producto no carga, aparece una ilustración SVG escrita a mano. HTML, CSS y JavaScript puros, sin dependencias; la lógica del carrito está separada del DOM y tiene tests unitarios.'
             },
             'harina-y-flor': {
                 name: 'Harina & Flor — Panadería',

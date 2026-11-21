@@ -115,6 +115,30 @@ export const projects: ProjectEntry[] = [
     tech: ['React', 'TypeScript', 'Vite', 'Vitest', 'GitHub Actions']
   },
   {
+    id: 'bazar-norte',
+    link: 'https://laura-m-stack.github.io/bazar-norte/',
+    image: 'projects/bazar-norte.webp',
+    tech: ['React', 'TypeScript', 'Vite', 'GitHub Actions']
+  },
+  {
+    id: 'trama',
+    link: 'https://laura-m-stack.github.io/trama/',
+    image: 'projects/trama.webp',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Actions']
+  },
+  {
+    id: 'manada',
+    link: 'https://laura-m-stack.github.io/manada/',
+    image: 'projects/manada.webp',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Actions']
+  },
+  {
+    id: 'casa-koi',
+    link: 'https://laura-m-stack.github.io/casa-koi/',
+    image: 'projects/casa-koi.webp?v=2',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Actions']
+  },
+  {
     id: 'rancho-linz',
     link: 'https://rancholinz.com.ar',
     image: 'projects/rancho-linz.webp',
@@ -161,12 +185,6 @@ export const projects: ProjectEntry[] = [
     link: 'https://anden9-travel.vercel.app/',
     image: 'projects/anden9-travel.webp',
     tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Zustand', 'Zod', 'Vitest', 'Playwright']
-  },
-  {
-    id: 'casa-koi',
-    link: 'https://laura-m-stack.github.io/casa-koi/',
-    image: 'projects/casa-koi.webp',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Actions']
   }
 ];
 
