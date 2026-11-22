@@ -188,6 +188,12 @@ export const projects: ProjectEntry[] = [
     tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Actions']
   },
   {
+    id: 'lenga',
+    link: 'https://laura-m-stack.github.io/lenga/',
+    image: 'projects/lenga.webp',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'SVG', 'Canvas', 'GitHub Actions']
+  },
+  {
     id: 'anden9-travel',
     link: 'https://anden9-travel.vercel.app/',
     image: 'projects/anden9-travel.webp',

@@ -312,6 +312,12 @@ export const translations = {
                 description:
                     'Retro site for a fictional neighborhood ice cream and coffee shop, with a layered parallax hero and photo bands, a flavor catalog with search and sold-out states, an "open now" status in Buenos Aires time and a pickup order form with flavor limits by size, extras and available pickup slots. Real photos fall back to illustrations if they fail to load. Plain HTML, CSS and JavaScript with no dependencies; the schedule, order and parallax logic is separated from the DOM and covered by 38 tests on the native Node runner.'
             },
+            'lenga': {
+                name: 'Lenga — Mountain Cabins',
+                role: 'Designer & Front End Developer',
+                description:
+                    'Site for fictional mountain cabins in Patagonia whose hero is a full-scene parallax: four landscape layers drawn in code zoom at different speeds while the same scroll turns the day from dawn to night, with the sun, moon, stars and the cabin lights. Each layer is rendered once per time of day and the scroll only moves and blends those images, so it stays smooth on phones. It also quotes stays night by night according to the season, with minimum stays, discounts, extras and deposit, suggests the next free dates and shows 60 days of availability. Plain HTML, CSS and JavaScript with no dependencies, covered by 58 tests on the native Node runner.'
+            },
             'ruido-sur': {
                 name: 'Ruido Sur — Record Label',
                 role: 'Designer & Front End Developer',
@@ -672,6 +678,12 @@ export const translations = {
                 role: 'Diseñadora y Desarrolladora Front End',
                 description:
                     'Sitio retro para una heladería y cafetería de barrio ficticia, con parallax por capas en el hero y en las bandas de fotos, catálogo de sabores con buscador y estado agotado, estado «abierto ahora» en hora de Buenos Aires y un pedido para retirar con límite de sabores según el tamaño, extras y horarios de retiro disponibles. Si una foto no carga, aparece una ilustración. HTML, CSS y JavaScript puros, sin dependencias; la lógica de horarios, pedido y parallax está separada del DOM y cubierta por 38 tests sobre el runner nativo de Node.'
+            },
+            'lenga': {
+                name: 'Lenga — Cabañas de montaña',
+                role: 'Diseñadora y Desarrolladora Front End',
+                description:
+                    'Sitio para unas cabañas de montaña ficticias en la Patagonia, cuyo hero es un parallax de escena completa: cuatro capas de paisaje dibujadas con código crecen a distinta velocidad mientras el mismo scroll lleva el día del alba a la noche, con sol, luna, estrellas y las luces de la cabaña. Cada capa se dibuja una sola vez por momento del día y el scroll solo mueve y funde esas imágenes, así que va fluido también en el celular. Además cotiza la estadía noche por noche según la temporada, con estadía mínima, descuentos, extras y seña, sugiere las próximas fechas libres y muestra la ocupación de 60 días. HTML, CSS y JavaScript puros, sin dependencias, con 58 tests sobre el runner nativo de Node.'
             },
             'ruido-sur': {
                 name: 'Ruido Sur — Sello discográfico',
