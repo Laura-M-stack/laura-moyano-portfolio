@@ -20,4 +20,17 @@ describe('Contact section', () => {
       expect(href).not.toBe('#');
     });
   });
+
+  it('includes a WhatsApp link with a prefilled message that says it comes from the portfolio', () => {
+    render(
+      <LanguageProvider>
+        <Contact />
+      </LanguageProvider>
+    );
+
+    const wa = screen.getByRole('link', { name: /whatsapp/i });
+    const url = new URL(wa.getAttribute('href') ?? '');
+    expect(url.hostname).toBe('wa.me');
+    expect(url.searchParams.get('text')).toMatch(/portfolio/i);
+  });
 });

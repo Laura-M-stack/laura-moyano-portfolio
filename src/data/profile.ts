@@ -8,6 +8,7 @@ export const profile = {
     linkedin: 'https://www.linkedin.com/in/laura-moyano-h',
     github: 'https://github.com/Laura-M-stack',
     email: 'mailto:lauraymh000@gmail.com',
+    whatsapp: 'https://wa.me/5493484528943',
   },
   keywords: [
     'Front End Development',

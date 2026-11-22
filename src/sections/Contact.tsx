@@ -7,6 +7,8 @@ export const Contact: React.FC = () => {
   const { language } = useLanguage();
   const t = translations[language];
   const c = t.contact;
+  // El mensaje armado dice que la persona viene del portfolio
+  const whatsapp = `${profile.links.whatsapp}?text=${encodeURIComponent(c.whatsappMessage)}`;
 
   return (
     <section id="contact" className="contact" aria-labelledby="contact-title">
@@ -25,6 +27,11 @@ export const Contact: React.FC = () => {
       </a>
 
       <ul className="contact-links">
+        <li>
+          <a href={whatsapp} target="_blank" rel="noreferrer">
+            WhatsApp <span aria-hidden="true">↗</span>
+          </a>
+        </li>
         <li>
           <a href={profile.links.linkedin} target="_blank" rel="noreferrer">
             LinkedIn <span aria-hidden="true">↗</span>

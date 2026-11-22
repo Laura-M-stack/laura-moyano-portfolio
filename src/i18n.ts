@@ -310,7 +310,7 @@ export const translations = {
                 name: 'Pistacho — Ice Cream & Coffee Shop',
                 role: 'Designer & Front End Developer',
                 description:
-                    'Retro site for a fictional neighborhood ice cream and coffee shop, with layered parallax that respects reduced-motion settings, a flavor catalog with search and sold-out states, an "open now" status in Buenos Aires time and a pickup order form with flavor limits by size, extras and available pickup slots. Real photos fall back to illustrations if they fail to load. Plain HTML, CSS and JavaScript with no dependencies; the schedule, order and parallax logic is separated from the DOM and covered by 38 tests on the native Node runner.'
+                    'Retro site for a fictional neighborhood ice cream and coffee shop, with a layered parallax hero and photo bands, a flavor catalog with search and sold-out states, an "open now" status in Buenos Aires time and a pickup order form with flavor limits by size, extras and available pickup slots. Real photos fall back to illustrations if they fail to load. Plain HTML, CSS and JavaScript with no dependencies; the schedule, order and parallax logic is separated from the DOM and covered by 38 tests on the native Node runner.'
             },
             'ruido-sur': {
                 name: 'Ruido Sur — Record Label',
@@ -349,13 +349,14 @@ export const translations = {
             titleStart: 'Have a project',
             titleEmphasis: 'in mind?',
             intro:
-                'Email me or find me on LinkedIn and GitHub. I\'m open to freelance projects and to full stack or frontend roles.',
+                'Email me, message me on WhatsApp or find me on LinkedIn and GitHub. I\'m open to freelance projects and to full stack or frontend roles.',
             emailTitle: 'Email',
             emailSubtitle: 'lauraymh000@gmail.com',
             linkedinTitle: 'LinkedIn',
             linkedinSubtitle: 'Let’s connect',
             githubTitle: 'GitHub',
-            githubSubtitle: 'github.com/Laura-M-stack'
+            githubSubtitle: 'github.com/Laura-M-stack',
+            whatsappMessage: "Hi Laura, I saw your portfolio and I'd like to talk about a project."
         }
     },
 
@@ -670,7 +671,7 @@ export const translations = {
                 name: 'Pistacho — Heladería y cafetería',
                 role: 'Diseñadora y Desarrolladora Front End',
                 description:
-                    'Sitio retro para una heladería y cafetería de barrio ficticia, con parallax por capas que respeta la preferencia de movimiento reducido, catálogo de sabores con buscador y estado agotado, estado «abierto ahora» en hora de Buenos Aires y un pedido para retirar con límite de sabores según el tamaño, extras y horarios de retiro disponibles. Si una foto no carga, aparece una ilustración. HTML, CSS y JavaScript puros, sin dependencias; la lógica de horarios, pedido y parallax está separada del DOM y cubierta por 38 tests sobre el runner nativo de Node.'
+                    'Sitio retro para una heladería y cafetería de barrio ficticia, con parallax por capas en el hero y en las bandas de fotos, catálogo de sabores con buscador y estado agotado, estado «abierto ahora» en hora de Buenos Aires y un pedido para retirar con límite de sabores según el tamaño, extras y horarios de retiro disponibles. Si una foto no carga, aparece una ilustración. HTML, CSS y JavaScript puros, sin dependencias; la lógica de horarios, pedido y parallax está separada del DOM y cubierta por 38 tests sobre el runner nativo de Node.'
             },
             'ruido-sur': {
                 name: 'Ruido Sur — Sello discográfico',
@@ -709,13 +710,14 @@ export const translations = {
             titleStart: '¿Tienes un proyecto',
             titleEmphasis: 'en mente?',
             intro:
-                'Escríbeme por email o encuéntrame en LinkedIn y GitHub. Estoy abierta a proyectos freelance y a posiciones full stack o frontend.',
+                'Escríbeme por email o por WhatsApp, o encuéntrame en LinkedIn y GitHub. Estoy abierta a proyectos freelance y a posiciones full stack o frontend.',
             emailTitle: 'Email',
             emailSubtitle: 'lauraymh000@gmail.com',
             linkedinTitle: 'LinkedIn',
             linkedinSubtitle: 'linkedin.com/in/laura-moyano-h',
             githubTitle: 'GitHub',
-            githubSubtitle: 'github.com/Laura-M-stack'
+            githubSubtitle: 'github.com/Laura-M-stack',
+            whatsappMessage: 'Hola Laura, vi tu portfolio y me gustaría hablar de un proyecto.'
         }
     }
 };
