@@ -328,7 +328,7 @@ export const translations = {
                 name: 'Ruido Sur — Record Label',
                 role: 'Designer & Front End Developer',
                 description:
-                    'Neo-brutalist site for a fictional independent label from the south of Buenos Aires: a show calendar built relative to today with genre filters, search and sold-out states, a live countdown to the next gig and ticket reservations (up to four per show) kept in the browser. Dates are handled in fixed Buenos Aires time, and the agenda and reservation logic lives apart from the DOM with 18 tests on the native Node runner. Plain HTML, CSS and JavaScript, no frameworks; the record covers are generated SVG.'
+                    'Zine-style site for a fictional independent label from the south of Buenos Aires. Every record has a riff synthesized live with Web Audio (drums, bass and distorted guitar, no audio files) while the vinyl slides out of its sleeve and spins, with a spectrum visualizer. The show calendar is built relative to today in Buenos Aires time, with a photo of each band, genre filters, search, sold-out states, a live countdown and ticket reservations (up to four per show) kept in the browser. The hero word stretches with the scroll using native CSS scroll timelines. Plain HTML, CSS and JavaScript, no frameworks, with 30 tests on the native Node runner.'
             },
             'rancho-linz': {
                 name: 'Rancho Linz – Phytotherapy Brand',
@@ -701,7 +701,7 @@ export const translations = {
                 name: 'Ruido Sur — Sello discográfico',
                 role: 'Diseñadora y Desarrolladora Front End',
                 description:
-                    'Sitio neobrutalista para un sello independiente ficticio del sur de Buenos Aires: agenda de shows armada en relación al día de hoy con filtros por género, búsqueda y estado agotado, cuenta regresiva en vivo hasta la próxima fecha y reservas de entradas (hasta cuatro por show) guardadas en el navegador. Las fechas se manejan en hora fija de Buenos Aires y la lógica de agenda y reservas está separada del DOM, con 18 tests sobre el runner nativo de Node. HTML, CSS y JavaScript puros, sin frameworks; las tapas de los discos son SVG generados.'
+                    'Sitio estilo fanzine para un sello independiente ficticio del sur de Buenos Aires. Cada disco tiene un riff que se sintetiza en vivo con Web Audio (batería, bajo y guitarra distorsionada, sin archivos de audio) mientras el vinilo asoma de la funda y gira, con un visualizador de espectro. La agenda se arma en relación al día de hoy en hora de Buenos Aires, con la foto de cada banda, filtros por género, búsqueda, estado agotado, cuenta regresiva en vivo y reservas de entradas (hasta cuatro por show) guardadas en el navegador. La palabra del hero se estira con el scroll usando líneas de tiempo nativas de CSS. HTML, CSS y JavaScript puros, sin frameworks, con 30 tests sobre el runner nativo de Node.'
             },
             'rancho-linz': {
                 name: 'Rancho Linz – Fitoterapia',

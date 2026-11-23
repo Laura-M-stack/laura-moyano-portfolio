@@ -74,16 +74,16 @@ export interface ProjectEntry {
 
 export const projects: ProjectEntry[] = [
   {
-    id: 'turnis',
-    link: 'https://turnisapp.com',
-    image: 'projects/turnis.webp',
-    tech: ['Tauri', 'React', 'TypeScript', 'SQLite']
+    id: 'atrio',
+    link: 'https://laura-m-stack.github.io/atrio/',
+    image: 'projects/atrio.webp',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'SVG', 'Web Animations API', 'GitHub Actions']
   },
   {
-    id: 'tigre-turismo',
-    link: 'https://laura-m-stack.github.io/tigre-turismo/',
-    image: 'projects/tigre-turismo.webp?v=3',
-    tech: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Leaflet', 'Vitest']
+    id: 'lenga',
+    link: 'https://laura-m-stack.github.io/lenga/',
+    image: 'projects/lenga.webp',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'SVG', 'Canvas', 'GitHub Actions']
   },
   {
     id: 'bar-meridiano',
@@ -92,52 +92,16 @@ export const projects: ProjectEntry[] = [
     tech: ['Astro', 'TypeScript', 'CSS', 'Vitest', 'GitHub Actions']
   },
   {
-    id: 'stackproof',
-    link: 'https://laura-m-stack.github.io/stackproof/',
-    image: 'projects/stackproof.webp?v=3',
-    tech: ['React', 'TypeScript', 'Viem']
-  },
-  {
-    id: 'ruido-sur',
-    link: 'https://laura-m-stack.github.io/ruido-sur/',
-    image: 'projects/ruido-sur.webp',
+    id: 'pistacho',
+    link: 'https://laura-m-stack.github.io/pistacho/',
+    image: 'projects/pistacho.webp',
     tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Actions']
   },
   {
-    id: 'vanta-studio',
-    link: 'https://laura-m-stack.github.io/recorte-estudio/',
-    image: 'projects/vanta-studio.webp?v=2',
-    tech: ['HTML5', 'CSS3', 'JavaScript']
-  },
-  {
-    id: 'huella-vet',
-    link: 'https://laura-m-stack.github.io/huella-vet/',
-    image: 'projects/huella-vet.webp',
-    tech: ['React', 'TypeScript', 'Vite', 'Vitest', 'GitHub Actions']
-  },
-  {
-    id: 'bazar-norte',
-    link: 'https://laura-m-stack.github.io/bazar-norte/',
-    image: 'projects/bazar-norte.webp',
-    tech: ['React', 'TypeScript', 'Vite', 'GitHub Actions']
-  },
-  {
-    id: 'trama',
-    link: 'https://laura-m-stack.github.io/trama/',
-    image: 'projects/trama.webp',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Actions']
-  },
-  {
-    id: 'manada',
-    link: 'https://laura-m-stack.github.io/manada/',
-    image: 'projects/manada.webp',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Actions']
-  },
-  {
-    id: 'casa-koi',
-    link: 'https://laura-m-stack.github.io/casa-koi/',
-    image: 'projects/casa-koi.webp?v=2',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Actions']
+    id: 'anden9-travel',
+    link: 'https://anden9-travel.vercel.app/',
+    image: 'projects/anden9-travel.webp',
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Zustand', 'Zod', 'Vitest', 'Playwright']
   },
   {
     id: 'rancho-linz',
@@ -146,10 +110,70 @@ export const projects: ProjectEntry[] = [
     tech: ['HTML5', 'CSS3', 'JavaScript', 'SEO', 'Tiendanube']
   },
   {
+    id: 'vanta-studio',
+    link: 'https://laura-m-stack.github.io/recorte-estudio/',
+    image: 'projects/vanta-studio.webp?v=2',
+    tech: ['HTML5', 'CSS3', 'JavaScript']
+  },
+  {
+    id: 'casa-koi',
+    link: 'https://laura-m-stack.github.io/casa-koi/',
+    image: 'projects/casa-koi.webp?v=2',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Actions']
+  },
+  {
     id: 'glamour-studio',
     link: 'https://laura-m-stack.github.io/glamour-studio/',
     image: 'projects/glamour-studio.webp?v=3',
     tech: ['React', 'TypeScript', 'Vite', 'Framer Motion', 'Vitest']
+  },
+  {
+    id: 'harina-y-flor',
+    link: 'https://laura-m-stack.github.io/harina-y-flor/',
+    image: 'projects/harina-y-flor.webp?v=2',
+    tech: ['Astro', 'TypeScript', 'Vitest', 'GitHub Actions']
+  },
+  {
+    id: 'huella-vet',
+    link: 'https://laura-m-stack.github.io/huella-vet/',
+    image: 'projects/huella-vet.webp',
+    tech: ['React', 'TypeScript', 'Vite', 'Vitest', 'GitHub Actions']
+  },
+  {
+    id: 'stackproof',
+    link: 'https://laura-m-stack.github.io/stackproof/',
+    image: 'projects/stackproof.webp?v=3',
+    tech: ['React', 'TypeScript', 'Viem']
+  },
+  {
+    id: 'manada',
+    link: 'https://laura-m-stack.github.io/manada/',
+    image: 'projects/manada.webp',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Actions']
+  },
+  {
+    id: 'trama',
+    link: 'https://laura-m-stack.github.io/trama/',
+    image: 'projects/trama.webp',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Actions']
+  },
+  {
+    id: 'esmalte-club',
+    link: 'https://laura-m-stack.github.io/esmalte-club/',
+    image: 'projects/esmalte-club.webp?v=3',
+    tech: ['Astro', 'TypeScript', 'CSS', 'GitHub Actions']
+  },
+  {
+    id: 'tigre-turismo',
+    link: 'https://laura-m-stack.github.io/tigre-turismo/',
+    image: 'projects/tigre-turismo.webp?v=3',
+    tech: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Leaflet', 'Vitest']
+  },
+  {
+    id: 'bazar-norte',
+    link: 'https://laura-m-stack.github.io/bazar-norte/',
+    image: 'projects/bazar-norte.webp',
+    tech: ['React', 'TypeScript', 'Vite', 'GitHub Actions']
   },
   {
     id: 'hilo',
@@ -164,46 +188,22 @@ export const projects: ProjectEntry[] = [
     tech: ['Svelte 5', 'TypeScript', 'Vite', 'Vitest']
   },
   {
+    id: 'turnis',
+    link: 'https://turnisapp.com',
+    image: 'projects/turnis.webp',
+    tech: ['Tauri', 'React', 'TypeScript', 'SQLite']
+  },
+  {
+    id: 'ruido-sur',
+    link: 'https://laura-m-stack.github.io/ruido-sur/',
+    image: 'projects/ruido-sur.webp',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'Web Audio API', 'GitHub Actions']
+  },
+  {
     id: 'currency-converter',
     link: 'https://laura-m-stack.github.io/Currency-Converter-App/',
     image: 'projects/currency-converter.webp?v=4',
     tech: ['Svelte 5', 'TypeScript', 'Vite', 'Vitest']
-  },
-  {
-    id: 'esmalte-club',
-    link: 'https://laura-m-stack.github.io/esmalte-club/',
-    image: 'projects/esmalte-club.webp?v=3',
-    tech: ['Astro', 'TypeScript', 'CSS', 'GitHub Actions']
-  },
-  {
-    id: 'harina-y-flor',
-    link: 'https://laura-m-stack.github.io/harina-y-flor/',
-    image: 'projects/harina-y-flor.webp?v=2',
-    tech: ['Astro', 'TypeScript', 'Vitest', 'GitHub Actions']
-  },
-  {
-    id: 'pistacho',
-    link: 'https://laura-m-stack.github.io/pistacho/',
-    image: 'projects/pistacho.webp',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'GitHub Actions']
-  },
-  {
-    id: 'lenga',
-    link: 'https://laura-m-stack.github.io/lenga/',
-    image: 'projects/lenga.webp',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'SVG', 'Canvas', 'GitHub Actions']
-  },
-  {
-    id: 'atrio',
-    link: 'https://laura-m-stack.github.io/atrio/',
-    image: 'projects/atrio.webp',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'SVG', 'Web Animations API', 'GitHub Actions']
-  },
-  {
-    id: 'anden9-travel',
-    link: 'https://anden9-travel.vercel.app/',
-    image: 'projects/anden9-travel.webp',
-    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Zustand', 'Zod', 'Vitest', 'Playwright']
   }
 ];
 
