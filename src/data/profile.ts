@@ -110,6 +110,12 @@ export const projects: ProjectEntry[] = [
     tech: ['HTML5', 'CSS3', 'JavaScript', 'SEO', 'Tiendanube']
   },
   {
+    id: 'ruido-sur',
+    link: 'https://laura-m-stack.github.io/ruido-sur/',
+    image: 'projects/ruido-sur.webp',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'Web Audio API', 'GitHub Actions']
+  },
+  {
     id: 'vanta-studio',
     link: 'https://laura-m-stack.github.io/recorte-estudio/',
     image: 'projects/vanta-studio.webp?v=2',
@@ -192,12 +198,6 @@ export const projects: ProjectEntry[] = [
     link: 'https://turnisapp.com',
     image: 'projects/turnis.webp',
     tech: ['Tauri', 'React', 'TypeScript', 'SQLite']
-  },
-  {
-    id: 'ruido-sur',
-    link: 'https://laura-m-stack.github.io/ruido-sur/',
-    image: 'projects/ruido-sur.webp',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'Web Audio API', 'GitHub Actions']
   },
   {
     id: 'currency-converter',
