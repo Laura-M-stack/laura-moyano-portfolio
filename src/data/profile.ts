@@ -194,6 +194,12 @@ export const projects: ProjectEntry[] = [
     tech: ['HTML5', 'CSS3', 'JavaScript', 'SVG', 'Canvas', 'GitHub Actions']
   },
   {
+    id: 'atrio',
+    link: 'https://laura-m-stack.github.io/atrio/',
+    image: 'projects/atrio.webp',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'SVG', 'Web Animations API', 'GitHub Actions']
+  },
+  {
     id: 'anden9-travel',
     link: 'https://anden9-travel.vercel.app/',
     image: 'projects/anden9-travel.webp',

@@ -318,6 +318,12 @@ export const translations = {
                 description:
                     'Site for fictional mountain cabins in Patagonia whose hero is a full-scene parallax: four landscape layers drawn in code zoom at different speeds while the same scroll turns the day from dawn to night, with the sun, moon, stars and the cabin lights. Each layer is rendered once per time of day and the scroll only moves and blends those images, so it stays smooth on phones. It also quotes stays night by night according to the season, with minimum stays, discounts, extras and deposit, suggests the next free dates and shows 60 days of availability. Plain HTML, CSS and JavaScript with no dependencies, covered by 58 tests on the native Node runner.'
             },
+            'atrio': {
+                name: 'Atrio — Residential Development',
+                role: 'Designer & Front End Developer',
+                description:
+                    'Site for a fictional residential development whose hero tells the construction story with the scroll, Apple-product-page style: the plot with its measurements, the concrete structure rising floor by floor, the facade, the rooftop, and finally the building opening at the fifth floor to show the three apartments inside. The isometric building is an SVG generated from a simple 3D model, and the animation runs on the browser\'s native scroll timelines (ViewTimeline), with a requestAnimationFrame fallback and a static version for reduced motion. It also has units with filters, floor plans and sales status, a payment calculator with a USD down payment and peso installments indexed to construction costs, and a WhatsApp inquiry with the unit and the simulation already written. Plain HTML, CSS and JavaScript with no dependencies, covered by 29 tests on the native Node runner.'
+            },
             'ruido-sur': {
                 name: 'Ruido Sur — Record Label',
                 role: 'Designer & Front End Developer',
@@ -684,6 +690,12 @@ export const translations = {
                 role: 'Diseñadora y Desarrolladora Front End',
                 description:
                     'Sitio para unas cabañas de montaña ficticias en la Patagonia, cuyo hero es un parallax de escena completa: cuatro capas de paisaje dibujadas con código crecen a distinta velocidad mientras el mismo scroll lleva el día del alba a la noche, con sol, luna, estrellas y las luces de la cabaña. Cada capa se dibuja una sola vez por momento del día y el scroll solo mueve y funde esas imágenes, así que va fluido también en el celular. Además cotiza la estadía noche por noche según la temporada, con estadía mínima, descuentos, extras y seña, sugiere las próximas fechas libres y muestra la ocupación de 60 días. HTML, CSS y JavaScript puros, sin dependencias, con 58 tests sobre el runner nativo de Node.'
+            },
+            'atrio': {
+                name: 'Atrio — Desarrollo inmobiliario',
+                role: 'Diseñadora y Desarrolladora Front End',
+                description:
+                    'Sitio para un desarrollo inmobiliario ficticio cuyo hero cuenta la obra con el scroll, al estilo de las páginas de producto de Apple: el terreno con sus cotas, la estructura de hormigón que sube piso por piso, la fachada, la terraza y, al final, el edificio que se abre en el quinto piso para mostrar los tres departamentos por dentro. El edificio isométrico es un SVG generado desde un modelo 3D simple y la animación usa las líneas de tiempo de scroll nativas del navegador (ViewTimeline), con respaldo por requestAnimationFrame y una versión estática para movimiento reducido. Además tiene unidades con filtros, plano y estado de venta, un simulador de anticipo en dólares y cuotas en pesos ajustadas por CAC, y la consulta por WhatsApp con la unidad y la simulación ya escritas. HTML, CSS y JavaScript puros, sin dependencias, con 29 tests sobre el runner nativo de Node.'
             },
             'ruido-sur': {
                 name: 'Ruido Sur — Sello discográfico',
