@@ -7,7 +7,9 @@ export const Contact: React.FC = () => {
   const { language } = useLanguage();
   const t = translations[language];
   const c = t.contact;
-  // El mail sale con asunto y mensaje armados, así se sabe que la persona viene del portfolio
+  // El formulario del sitio de servicios (llega por mail) funciona aunque la persona no tenga un programa de
+  // correo configurado, que es lo que pasa con un mailto en muchas compus. El mensaje dice que viene del portfolio.
+  const formulario = `${profile.links.contactForm[language]}?consulta=${encodeURIComponent(c.emailBody)}&utm_source=portfolio#contacto`;
   const email = `${profile.links.email}?subject=${encodeURIComponent(c.emailSubject)}&body=${encodeURIComponent(c.emailBody)}`;
 
   return (
@@ -21,10 +23,13 @@ export const Contact: React.FC = () => {
       </h2>
       <p className="contact-intro">{c.intro}</p>
 
-      <a href={email} className="contact-email">
-        {c.emailSubtitle}
+      <a href={formulario} className="contact-email" target="_blank" rel="noreferrer">
+        {c.formCta}
         <span aria-hidden="true">→</span>
       </a>
+      <p className="contact-alt">
+        {c.orEmail} <a href={email}>{c.emailSubtitle}</a>
+      </p>
 
       <ul className="contact-links">
         <li>

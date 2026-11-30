@@ -21,12 +21,18 @@ describe('Contact section', () => {
     });
   });
 
-  it('has an email link with a prefilled message that says it comes from the portfolio, and no phone number', () => {
+  it('links to the contact form and to email, both saying it comes from the portfolio, and has no phone number', () => {
     render(
       <LanguageProvider>
         <Contact />
       </LanguageProvider>
     );
+
+    const form = screen.getByRole('link', { name: /message|mensaje/i });
+    const url = new URL(form.getAttribute('href') ?? '');
+    expect(url.hostname).toBe('laura-moyano-web.pages.dev');
+    expect(url.hash).toBe('#contacto');
+    expect(url.searchParams.get('consulta')).toMatch(/portfolio/i);
 
     const mail = screen.getByRole('link', { name: /@/ });
     const href = mail.getAttribute('href') ?? '';

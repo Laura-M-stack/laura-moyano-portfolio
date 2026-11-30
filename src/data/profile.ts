@@ -8,6 +8,8 @@ export const profile = {
     linkedin: 'https://www.linkedin.com/in/laura-moyano-h',
     github: 'https://github.com/Laura-M-stack',
     email: 'mailto:lauraymh000@gmail.com',
+    // Formulario de contacto del sitio de servicios, en el idioma del portfolio
+    contactForm: { en: 'https://laura-moyano-web.pages.dev/en', es: 'https://laura-moyano-web.pages.dev/es' },
   },
   keywords: [
     'Front End Development',
