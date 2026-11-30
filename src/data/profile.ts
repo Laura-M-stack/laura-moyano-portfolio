@@ -194,6 +194,12 @@ export const projects: ProjectEntry[] = [
     tech: ['Svelte 5', 'TypeScript', 'Vite', 'Vitest']
   },
   {
+    id: 'desktop-apps',
+    link: 'https://laura-moyano-web.pages.dev/productos',
+    image: 'projects/apps-escritorio.webp',
+    tech: ['Tauri 2', 'React', 'TypeScript', 'Rust', 'Vitest']
+  },
+  {
     id: 'turnis',
     link: 'https://turnisapp.com',
     image: 'projects/turnis.webp',

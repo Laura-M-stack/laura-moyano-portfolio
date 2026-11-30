@@ -20,7 +20,7 @@ export const translations = {
             lede: 'Before I started coding I spent 20+ years in entrepreneurship, logistics and customer service. Today I put that experience into building software end to end — from architecture to interface — with React, TypeScript and UX design.',
             facts: [
                 { label: 'Recent work', value: 'Freelance QA for Liga del Rey (Uruguay) · Website and store for Rancho Linz' },
-                { label: 'Shipped', value: 'Turnis, appointment app for small businesses' },
+                { label: 'Shipped', value: 'Turnis and six desktop apps for the home, sold on Mercado Libre' },
                 { label: 'Studies', value: 'Web Development degree · UNER, 2026' }
             ],
             ctaProjects: 'See projects',
@@ -63,7 +63,7 @@ export const translations = {
             { key: 'dev', value: '~4', label: 'years building software' },
             { key: 'english', value: 'C2', label: 'English level (EF SET)' },
             { key: 'talks', value: '', label: 'talks and panels on AI' },
-            { key: 'product', value: '1', label: 'own product shipped: Turnis' }
+            { key: 'product', value: '7', label: 'own desktop apps shipped and on sale' }
         ],
         experience: {
             'chicks-group': {
@@ -204,6 +204,12 @@ export const translations = {
             ]
         },
         projects: {
+            'desktop-apps': {
+                name: 'Home apps — 6 Windows desktop apps',
+                role: 'Full Stack Developer & Product Designer',
+                description:
+                    'Six desktop apps I designed, built and sell on Mercado Libre: a planner, a household budget, a recipe book with weekly menus, and record books for pets, the car and the home. One shared foundation: local data with no internet, 11 palettes with dark mode, automatic backups, undo, a 14-day trial and Ed25519-signed licenses that activate offline.'
+            },
             'turnis': {
                 name: 'Turnis — Appointment Manager App',
                 role: 'Full Stack Developer & Product Designer',
@@ -393,7 +399,7 @@ export const translations = {
             lede: 'Antes de programar pasé más de 20 años en emprendimientos, logística y atención al cliente. Hoy uso esa experiencia para construir software de punta a punta —de la arquitectura a la interfaz— con React, TypeScript y diseño UX.',
             facts: [
                 { label: 'Reciente', value: 'QA freelance para Liga del Rey (Uruguay) · Sitio y tienda para Rancho Linz' },
-                { label: 'Lanzado', value: 'Turnis, app de turnos para pymes' },
+                { label: 'Lanzado', value: 'Turnis y seis apps de escritorio para el hogar, a la venta en Mercado Libre' },
                 { label: 'Formación', value: 'Tecnicatura en Desarrollo Web · UNER, 2026' }
             ],
             ctaProjects: 'Ver proyectos',
@@ -436,7 +442,7 @@ export const translations = {
             { key: 'dev', value: '~4', label: 'años desarrollando software' },
             { key: 'english', value: 'C2', label: 'nivel de inglés (EF SET)' },
             { key: 'talks', value: '', label: 'charlas y paneles sobre IA' },
-            { key: 'product', value: '1', label: 'producto propio lanzado: Turnis' }
+            { key: 'product', value: '7', label: 'apps de escritorio propias lanzadas y a la venta' }
         ],
         skills: {
             eyebrow: "Con qué construyo",
@@ -577,6 +583,12 @@ export const translations = {
             }
         ],
         projects: {
+            'desktop-apps': {
+                name: 'Apps para el hogar — 6 apps de escritorio para Windows',
+                role: 'Desarrolladora Full Stack & Diseñadora de Producto',
+                description:
+                    'Seis apps de escritorio que diseñé, programé y vendo en Mercado Libre: planner, presupuesto del hogar, recetario con menú semanal y libretas para mascotas, el auto y la casa. Comparten una base: datos locales sin internet, 11 paletas con modo oscuro, copias automáticas, deshacer, prueba de 14 días y licencias firmadas con Ed25519 que se activan sin conexión.'
+            },
             'turnis': {
                 name: 'Turnis — Gestionador de turnos',
                 role: 'Desarrolladora Full Stack & Diseñadora de Producto',
