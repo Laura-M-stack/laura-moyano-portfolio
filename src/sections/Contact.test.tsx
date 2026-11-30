@@ -21,16 +21,19 @@ describe('Contact section', () => {
     });
   });
 
-  it('includes a WhatsApp link with a prefilled message that says it comes from the portfolio', () => {
+  it('has an email link with a prefilled message that says it comes from the portfolio, and no phone number', () => {
     render(
       <LanguageProvider>
         <Contact />
       </LanguageProvider>
     );
 
-    const wa = screen.getByRole('link', { name: /whatsapp/i });
-    const url = new URL(wa.getAttribute('href') ?? '');
-    expect(url.hostname).toBe('wa.me');
-    expect(url.searchParams.get('text')).toMatch(/portfolio/i);
+    const mail = screen.getByRole('link', { name: /@/ });
+    const href = mail.getAttribute('href') ?? '';
+    expect(href.startsWith('mailto:')).toBe(true);
+    const params = new URLSearchParams(href.split('?')[1] ?? '');
+    expect(params.get('body')).toMatch(/portfolio/i);
+    expect(screen.queryByRole('link', { name: /whatsapp/i })).toBeNull();
+    screen.getAllByRole('link').forEach((a: HTMLElement) => expect(a.getAttribute('href')).not.toMatch(/wa\.me/));
   });
 });

@@ -367,14 +367,15 @@ export const translations = {
             titleStart: 'Have a project',
             titleEmphasis: 'in mind?',
             intro:
-                'Email me, message me on WhatsApp or find me on LinkedIn and GitHub. I\'m open to freelance projects and to full stack or frontend roles.',
+                'Email me or find me on LinkedIn and GitHub. I\'m open to freelance projects and to full stack or frontend roles.',
             emailTitle: 'Email',
             emailSubtitle: 'lauraymh000@gmail.com',
             linkedinTitle: 'LinkedIn',
             linkedinSubtitle: 'Let’s connect',
             githubTitle: 'GitHub',
             githubSubtitle: 'github.com/Laura-M-stack',
-            whatsappMessage: "Hi Laura, I saw your portfolio and I'd like to talk about a project."
+            emailSubject: 'Project inquiry from your portfolio',
+            emailBody: "Hi Laura, I saw your portfolio and I'd like to talk about a project."
         }
     },
 
@@ -746,14 +747,15 @@ export const translations = {
             titleStart: '¿Tienes un proyecto',
             titleEmphasis: 'en mente?',
             intro:
-                'Escríbeme por email o por WhatsApp, o encuéntrame en LinkedIn y GitHub. Estoy abierta a proyectos freelance y a posiciones full stack o frontend.',
+                'Escríbeme por email o encuéntrame en LinkedIn y GitHub. Estoy abierta a proyectos freelance y a posiciones full stack o frontend.',
             emailTitle: 'Email',
             emailSubtitle: 'lauraymh000@gmail.com',
             linkedinTitle: 'LinkedIn',
             linkedinSubtitle: 'linkedin.com/in/laura-moyano-h',
             githubTitle: 'GitHub',
             githubSubtitle: 'github.com/Laura-M-stack',
-            whatsappMessage: 'Hola Laura, vi tu portfolio y me gustaría hablar de un proyecto.'
+            emailSubject: 'Consulta desde tu portfolio',
+            emailBody: 'Hola Laura, vi tu portfolio y me gustaría hablar de un proyecto.'
         }
     }
 };
