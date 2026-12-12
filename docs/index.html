@@ -1,58 +1,26 @@
 <!doctype html>
-<html lang="es" data-palette="papel" data-mode="light">
-
+<html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Laura Moyano · Desarrolladora full stack</title>
-  <meta name="description"
-    content="Laura Moyano, desarrolladora full stack. Productos digitales hechos con criterio de negocio y foco en quien los usa." />
-
-  <!-- Open Graph (LinkedIn, etc.) -->
-  <meta property="og:title" content="Laura Moyano · Desarrolladora full stack" />
-  <meta property="og:description"
-    content="Productos digitales hechos con criterio de negocio y foco en quien los usa." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://laura-m-stack.github.io/laura-moyano-portfolio/preview.png" />
-
-  <!-- SVG for modern browsers, PNG fallback, and a square icon for iOS home screens -->
+  <title>Laura Moyano · Diseño y desarrollo web</title>
+  <meta name="description" content="Mi portfolio se mudó a laura-moyano-web.pages.dev." />
+  <link rel="canonical" href="https://laura-moyano-web.pages.dev/" />
+  <meta http-equiv="refresh" content="0; url=https://laura-moyano-web.pages.dev/?utm_source=portfolio-viejo" />
   <link rel="icon" type="image/svg+xml" href="/laura-moyano-portfolio/favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="/laura-moyano-portfolio/favicon-32.png" />
-  <link rel="apple-touch-icon" href="/laura-moyano-portfolio/apple-touch-icon.png" />
-  <meta name="theme-color" content="#f3eee4" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#171512" media="(prefers-color-scheme: dark)" />
-
-  <!-- Apply saved palette/mode before first paint (avoids a flash of the wrong theme).
-       Must stay in sync with src/context/ThemeContext.tsx -->
-  <script>
-    (function () {
-      var palettes = ['papel', 'tinta', 'bosque', 'ciruela'];
-      var root = document.documentElement;
-      try {
-        var p = localStorage.getItem('lm-portfolio-palette');
-        if (palettes.indexOf(p) !== -1) root.setAttribute('data-palette', p);
-        var m = localStorage.getItem('lm-portfolio-mode');
-        if (m !== 'light' && m !== 'dark') {
-          m = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        }
-        root.setAttribute('data-mode', m);
-        root.style.colorScheme = m;
-      } catch (e) { /* storage blocked: keep defaults */ }
-    })();
-  </script>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap"
-    rel="stylesheet" />
-  <script type="module" crossorigin src="/laura-moyano-portfolio/assets/index-dxgr0Yy2.js"></script>
-  <link rel="stylesheet" crossorigin href="/laura-moyano-portfolio/assets/index-42pIHozP.css">
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; box-sizing: border-box;
+      font: 400 18px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f3eee4; color: #171512; text-align: center; }
+    a { color: #8a2c5c; font-weight: 600; text-underline-offset: 3px; }
+    @media (prefers-color-scheme: dark) { body { background: #171512; color: #f3eee4; } a { color: #f0a6cc; } }
+  </style>
 </head>
-
 <body>
-  <div id="root"></div>
+  <main>
+    <p>Mi portfolio se mudó.</p>
+    <p><a href="https://laura-moyano-web.pages.dev/?utm_source=portfolio-viejo">Ir a laura-moyano-web.pages.dev</a></p>
+  </main>
 </body>
-
 </html>

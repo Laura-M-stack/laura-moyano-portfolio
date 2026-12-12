@@ -3,7 +3,7 @@
 Personal portfolio of **Laura Moyano**, full stack developer based in Buenos Aires, Argentina.
 Editorial design, bilingual (ES / EN) and a theme system built on design tokens.
 
-**Live site:** https://laura-m-stack.github.io/laura-moyano-portfolio/
+**Live site:** this address now redirects to https://laura-moyano-web.pages.dev/ (`docs/index.html` and `docs/404.html`). Running `npm run build` would overwrite `docs/` with the old portfolio again.
 
 ![Hero of the portfolio in the Paper palette](public/preview.png)
 
