@@ -21,7 +21,7 @@ export const translations = {
             facts: [
                 { label: 'Recent work', value: 'Freelance QA for Liga del Rey (Uruguay) · Website and store for Rancho Linz' },
                 { label: 'Shipped', value: 'Turnis and six desktop apps for the home, sold on Mercado Libre' },
-                { label: 'Studies', value: 'Web Development degree · UNER, 2026 · Bachelor\'s at UNICABA, 2027–2028' }
+                { label: 'Studies', value: 'Technician degree (UNER) · Bachelor\'s (UNICABA)' }
             ],
             ctaProjects: 'See projects',
             ctaContact: 'Email me'
@@ -404,7 +404,7 @@ export const translations = {
             facts: [
                 { label: 'Reciente', value: 'QA freelance para Liga del Rey (Uruguay) · Sitio y tienda para Rancho Linz' },
                 { label: 'Lanzado', value: 'Turnis y seis apps de escritorio para el hogar, a la venta en Mercado Libre' },
-                { label: 'Formación', value: 'Tecnicatura en Desarrollo Web · UNER, 2026 · Licenciatura en la UNICABA, 2027–2028' }
+                { label: 'Formación', value: 'Tecnicatura (UNER) · Licenciatura (UNICABA)' }
             ],
             ctaProjects: 'Ver proyectos',
             ctaContact: 'Escribirme'
