@@ -70,6 +70,6 @@ After changing anything, run `npm run build` and commit the updated `docs/` fold
 
 ## Contact
 
-- Email: lauraymh000@gmail.com
+- Email: [send me an email](mailto:lauraymh000@gmail.com)
 - LinkedIn: [laura-moyano-h](https://www.linkedin.com/in/laura-moyano-h)
 - GitHub: [Laura-M-stack](https://github.com/Laura-M-stack)

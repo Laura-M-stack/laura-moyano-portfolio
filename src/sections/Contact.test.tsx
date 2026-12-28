@@ -34,12 +34,14 @@ describe('Contact section', () => {
     expect(url.hash).toBe('#contacto');
     expect(url.searchParams.get('consulta')).toMatch(/portfolio/i);
 
-    const mail = screen.getByRole('link', { name: /@/ });
+    const mail = screen.getByRole('link', { name: /correo|email/i });
     const href = mail.getAttribute('href') ?? '';
     expect(href.startsWith('mailto:')).toBe(true);
     const params = new URLSearchParams(href.split('?')[1] ?? '');
     expect(params.get('body')).toMatch(/portfolio/i);
     expect(screen.queryByRole('link', { name: /whatsapp/i })).toBeNull();
     screen.getAllByRole('link').forEach((a: HTMLElement) => expect(a.getAttribute('href')).not.toMatch(/wa\.me/));
+    // La dirección no se muestra como texto: solo el enlace con «escríbeme por correo».
+    expect(document.body.textContent).not.toMatch(/@/);
   });
 });

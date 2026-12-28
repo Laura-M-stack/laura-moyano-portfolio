@@ -345,7 +345,7 @@ export const translations = {
         },
         talks: {
             'm1000ia-webinar': {
-                title: 'AI in Action: Hacking your Daily Productivity',
+                title: 'AI in Action: Hacking Your Daily Productivity',
                 event: 'M1000IA Program',
                 description:
                     'Webinar on how to use AI tools to automate daily tasks and boost focus and efficiency.'
@@ -369,13 +369,14 @@ export const translations = {
             intro:
                 'Send me a message or an email, or find me on LinkedIn and GitHub. I\'m open to freelance projects and to full stack or frontend roles.',
             emailTitle: 'Email',
-            emailSubtitle: 'lauraymh000@gmail.com',
+            emailSubtitle: 'Send me an email',
             linkedinTitle: 'LinkedIn',
             linkedinSubtitle: 'Let’s connect',
             githubTitle: 'GitHub',
             githubSubtitle: 'github.com/Laura-M-stack',
             formCta: 'Send me a message',
-            orEmail: 'Or email me at',
+            orEmail: 'Or, if you prefer,',
+            emailLink: 'send me an email',
             emailSubject: 'Project inquiry from your portfolio',
             emailBody: "Hi Laura, I saw your portfolio and I'd like to talk about a project."
         }
@@ -436,7 +437,7 @@ export const translations = {
             showLess: 'Ver menos proyectos'
         },
         about: [
-            "Soy desarrolladora Full Stack y me muevo en la intersección entre código, diseño y producto. Me gusta construir cosas de punta a punta — desde la arquitectura hasta la interfaz — prestando atención a cómo se sienten al usarlas.",
+            "Soy desarrolladora Full Stack y me muevo en la intersección entre código, diseño y producto. Me gusta construir cosas de punta a punta —desde la arquitectura hasta la interfaz—, prestando atención a cómo se sienten al usarlas.",
             "Desarrollé interfaces para una plataforma de exchange, entrené modelos de lenguaje, lideré un proyecto en un hackathon blockchain que ganó un premio a la innovación, y construí cosas más chicas simplemente porque me parecieron interesantes.",
             "Actualmente estoy terminando la Tecnicatura Universitaria en Desarrollo Web, trabajando en mis propios proyectos, y uso este espacio como registro de lo que construí y lo que voy aprendiendo."
         ],
@@ -512,7 +513,7 @@ export const translations = {
                 role: 'Entrenadora de IA',
                 period: 'Oct 2024 – Mayo 2025',
                 description:
-                    'Entrenamiento y evaluación de modelos de lenguaje, enfocada en calidad y mejora de prompts.',
+                    'Entrenamiento y evaluación de modelos de lenguaje, con foco en la calidad y la mejora de prompts.',
                 highlights: [
                     'Desarrollo de prompts de evaluación para tareas de texto e imagen.',
                     'Contribución a flujos de fine-tuning y testing de modelos.',
@@ -614,13 +615,13 @@ export const translations = {
                 name: 'StackProof — DApp Web3',
                 role: 'Desarrolladora Full Stack',
                 description:
-                    'DApp demo Web3 que conecta una wallet y permite firmar un mensaje para generar una “prueba” verificable. Hecha para mostrar integración con wallet, flujo de firmas y una UI prolija.'
+                    'DApp demo Web3 que conecta una wallet y permite firmar un mensaje para generar una «prueba» verificable. Hecha para mostrar integración con wallet, flujo de firmas y una UI prolija.'
             },
             'currency-converter': {
                 name: 'App Conversor de Monedas',
                 role: 'Desarrolladora Front End',
                 description:
-                    'Convierte mientras escribís, con más de 160 monedas y buscador, seis idiomas, modo claro/oscuro e historial. Rediseñada en Svelte 5 con runes, un selector de monedas accesible por teclado y la lógica cubierta con tests unitarios.'
+                    'Convierte mientras escribes, con más de 160 monedas y buscador, seis idiomas, modo claro/oscuro e historial. Rediseñada en Svelte 5 con runes, un selector de monedas accesible por teclado y la lógica cubierta con tests unitarios.'
             },
             'glamour-studio': {
                 name: 'Glamour Studio — Salón de belleza',
@@ -644,7 +645,7 @@ export const translations = {
                 name: 'Bar Meridiano — Coctelería',
                 role: 'Diseñadora y Desarrolladora Front End',
                 description:
-                    'Landing Art Déco para una coctelería ficticia en esmeralda y dorado. Muestra el estado “abierto ahora” en hora de Buenos Aires, incluso con cierre pasada la medianoche, y un formulario de reservas que valida la fecha y ofrece solo horarios válidos. Hecha en Astro; la lógica de horarios y reservas tiene tests unitarios.'
+                    'Landing Art Déco para una coctelería ficticia en esmeralda y dorado. Muestra el estado «abierto ahora» en hora de Buenos Aires, incluso con cierre pasada la medianoche, y un formulario de reservas que valida la fecha y ofrece solo horarios válidos. Hecha en Astro; la lógica de horarios y reservas tiene tests unitarios.'
             },
             'huella-vet': {
                 name: 'Huella Vet — Gestión de veterinaria',
@@ -716,7 +717,7 @@ export const translations = {
                 name: 'Ruido Sur — Sello discográfico',
                 role: 'Diseñadora y Desarrolladora Front End',
                 description:
-                    'Sitio estilo fanzine para un sello independiente ficticio del sur de Buenos Aires. Cada disco tiene un riff que se sintetiza en vivo con Web Audio (batería, bajo y guitarra distorsionada, sin archivos de audio) mientras el vinilo asoma de la funda y gira, con un visualizador de espectro. La agenda se arma en relación al día de hoy en hora de Buenos Aires, con la foto de cada banda, filtros por género, búsqueda, estado agotado, cuenta regresiva en vivo y reservas de entradas (hasta cuatro por show) guardadas en el navegador. La palabra del hero se estira con el scroll usando líneas de tiempo nativas de CSS. HTML, CSS y JavaScript puros, sin frameworks, con 30 tests sobre el runner nativo de Node.'
+                    'Sitio estilo fanzine para un sello independiente ficticio del sur de Buenos Aires. Cada disco tiene un riff que se sintetiza en vivo con Web Audio (batería, bajo y guitarra distorsionada, sin archivos de audio) mientras el vinilo asoma de la funda y gira, con un visualizador de espectro. La agenda se arma en relación con el día de hoy en hora de Buenos Aires, con la foto de cada banda, filtros por género, búsqueda, estado agotado, cuenta regresiva en vivo y reservas de entradas (hasta cuatro por show) guardadas en el navegador. La palabra del hero se estira con el scroll usando líneas de tiempo nativas de CSS. HTML, CSS y JavaScript puros, sin frameworks, con 30 tests sobre el runner nativo de Node.'
             },
             'rancho-linz': {
                 name: 'Rancho Linz – Fitoterapia',
@@ -751,13 +752,14 @@ export const translations = {
             intro:
                 'Escríbeme un mensaje o un email, o encuéntrame en LinkedIn y GitHub. Estoy abierta a proyectos freelance y a posiciones full stack o frontend.',
             emailTitle: 'Email',
-            emailSubtitle: 'lauraymh000@gmail.com',
+            emailSubtitle: 'Escríbeme por correo',
             linkedinTitle: 'LinkedIn',
             linkedinSubtitle: 'linkedin.com/in/laura-moyano-h',
             githubTitle: 'GitHub',
             githubSubtitle: 'github.com/Laura-M-stack',
             formCta: 'Escríbeme un mensaje',
-            orEmail: 'O escríbeme a',
+            orEmail: 'O, si lo prefieres,',
+            emailLink: 'escríbeme por correo',
             emailSubject: 'Consulta desde tu portfolio',
             emailBody: 'Hola Laura, vi tu portfolio y me gustaría hablar de un proyecto.'
         }
