@@ -17,11 +17,11 @@ export const translations = {
             titleStart: 'Digital products built with',
             titleEmphasis: 'business sense',
             titleEnd: ' and a focus on the people who use them.',
-            lede: 'Before I started coding I spent 20+ years in entrepreneurship, logistics and customer service. Today I put that experience into building software end to end — from architecture to interface — with React, TypeScript and UX design.',
+            lede: 'Before I started coding I worked in entrepreneurship, logistics and customer service. Today I put that experience into building software end to end — from architecture to interface — with React, TypeScript and UX design.',
             facts: [
                 { label: 'Recent work', value: 'Freelance QA for Liga del Rey (Uruguay) · Website and store for Rancho Linz' },
                 { label: 'Shipped', value: 'Turnis and six desktop apps for the home, sold on Mercado Libre' },
-                { label: 'Studies', value: 'Web Development degree · UNER, 2026' }
+                { label: 'Studies', value: 'Technician degree (UNER) · Bachelor\'s (UNICABA)' }
             ],
             ctaProjects: 'See projects',
             ctaContact: 'Email me'
@@ -44,7 +44,7 @@ export const translations = {
             projectsEyebrow: 'Things I\'ve built',
             talksEyebrow: 'Talks & events',
             contactEyebrow: 'Find me here',
-            aboutTitle: 'Twenty years solving business problems. Now with code.',
+            aboutTitle: 'From solving business problems to solving them with code.',
             experienceTitle: "Where I've worked",
             projectsTitle: "Products and sites I've built",
             talksTitle: 'Talks & panels',
@@ -56,10 +56,10 @@ export const translations = {
         about: [
             "I'm a Full Stack Developer who gravitates toward the intersection of code, design and product thinking. I like building things end-to-end — from the architecture to the interface — and paying attention to how they actually feel to use.",
             "I've shipped interfaces for a crypto exchange, trained language models, led a blockchain hackathon project that won an innovation award, and built smaller things just because they seemed interesting.",
-            "Right now I'm finishing my university technician degree in web development, building my own projects, and using this space as a record of what I've made and what I'm learning."
+            "I've completed my university technician degree in web development at UNER, and from March 2027 to July 2028 I'll be studying for a Bachelor's in Digital Technologies at the Universidad de la Ciudad de Buenos Aires. Meanwhile, I build my own projects and use this space as a record of what I've made and what I'm learning."
         ],
         aboutStats: [
-            { key: 'business', value: '+20', label: 'years in entrepreneurship, logistics and customer service before writing code' },
+            { key: 'business', value: '3', label: 'fields I worked in before writing code: entrepreneurship, logistics and customer service' },
             { key: 'dev', value: '~4', label: 'years building software' },
             { key: 'english', value: 'C2', label: 'English level (EF SET)' },
             { key: 'talks', value: '', label: 'talks and panels on AI' },
@@ -129,15 +129,15 @@ export const translations = {
                 title: 'University Technician in Web Development',
                 institution: 'Universidad Nacional de Entre Ríos (UNER)',
                 description:
-                    'Program focused on full stack web development, databases, design patterns and application architecture. Expected graduation: November 2026.',
+                    'Program focused on full stack web development, databases, design patterns and application architecture. Completed in 2026.',
                 year: '2024 – 2026'
             },
             {
                 title: 'Bachelor\'s Degree in Digital Technologies',
                 institution: 'Universidad de la Ciudad de Buenos Aires (UNICABA)',
                 description:
-                    'Continuation of my academic path in technology, building on the Technician degree. Planned start in 2027.',
-                year: '2027 – 2028 (planned)'
+                    'Continuation of my academic path in technology, building on the Technician degree. From March 2027 to July 2028.',
+                year: '2027 – 2028'
             },
             {
                 title: 'Diploma in Digital Transformation',
@@ -400,11 +400,11 @@ export const translations = {
             titleStart: 'Productos digitales hechos con',
             titleEmphasis: 'criterio de negocio',
             titleEnd: ' y foco en quien los usa.',
-            lede: 'Antes de programar pasé más de 20 años en emprendimientos, logística y atención al cliente. Hoy uso esa experiencia para construir software de punta a punta —de la arquitectura a la interfaz— con React, TypeScript y diseño UX.',
+            lede: 'Antes de programar trabajé en emprendimientos, logística y atención al cliente. Hoy uso esa experiencia para construir software de punta a punta —de la arquitectura a la interfaz— con React, TypeScript y diseño UX.',
             facts: [
                 { label: 'Reciente', value: 'QA freelance para Liga del Rey (Uruguay) · Sitio y tienda para Rancho Linz' },
                 { label: 'Lanzado', value: 'Turnis y seis apps de escritorio para el hogar, a la venta en Mercado Libre' },
-                { label: 'Formación', value: 'Tecnicatura en Desarrollo Web · UNER, 2026' }
+                { label: 'Formación', value: 'Tecnicatura (UNER) · Licenciatura (UNICABA)' }
             ],
             ctaProjects: 'Ver proyectos',
             ctaContact: 'Escribirme'
@@ -427,7 +427,7 @@ export const translations = {
             projectsEyebrow: 'Cosas que construí',
             talksEyebrow: 'Charlas y eventos',
             contactEyebrow: 'Contacto',
-            aboutTitle: 'Veinte años resolviendo problemas de negocio. Ahora, con código.',
+            aboutTitle: 'De resolver problemas de negocio a resolverlos con código.',
             experienceTitle: 'Dónde trabajé',
             projectsTitle: 'Productos y sitios que construí',
             talksTitle: 'Charlas y paneles',
@@ -439,10 +439,10 @@ export const translations = {
         about: [
             "Soy desarrolladora Full Stack y me muevo en la intersección entre código, diseño y producto. Me gusta construir cosas de punta a punta —desde la arquitectura hasta la interfaz—, prestando atención a cómo se sienten al usarlas.",
             "Desarrollé interfaces para una plataforma de exchange, entrené modelos de lenguaje, lideré un proyecto en un hackathon blockchain que ganó un premio a la innovación, y construí cosas más chicas simplemente porque me parecieron interesantes.",
-            "Actualmente estoy terminando la Tecnicatura Universitaria en Desarrollo Web, trabajando en mis propios proyectos, y uso este espacio como registro de lo que construí y lo que voy aprendiendo."
+            "Terminé la Tecnicatura Universitaria en Desarrollo Web en la UNER y, entre marzo de 2027 y julio de 2028, voy a cursar la Licenciatura en Tecnologías Digitales en la Universidad de la Ciudad de Buenos Aires. Mientras tanto, trabajo en mis propios proyectos y uso este espacio como registro de lo que construí y lo que voy aprendiendo."
         ],
         aboutStats: [
-            { key: 'business', value: '+20', label: 'años en emprendimientos, logística y atención al cliente antes de escribir código' },
+            { key: 'business', value: '3', label: 'áreas en las que trabajé antes de escribir código: emprendimientos, logística y atención al cliente' },
             { key: 'dev', value: '~4', label: 'años desarrollando software' },
             { key: 'english', value: 'C2', label: 'nivel de inglés (EF SET)' },
             { key: 'talks', value: '', label: 'charlas y paneles sobre IA' },
@@ -561,15 +561,15 @@ export const translations = {
                 title: 'Tecnicatura Universitaria en Desarrollo Web',
                 institution: 'Universidad Nacional de Entre Ríos (UNER)',
                 description:
-                    'Carrera orientada al desarrollo web full stack, bases de datos, patrones de diseño y arquitectura de aplicaciones. Graduación estimada: noviembre de 2026.',
+                    'Carrera orientada al desarrollo web full stack, bases de datos, patrones de diseño y arquitectura de aplicaciones. Finalizada en 2026.',
                 year: '2024 – 2026'
             },
             {
                 title: 'Licenciatura en Tecnologías Digitales',
                 institution: 'Universidad de la Ciudad de Buenos Aires (UNICABA)',
                 description:
-                    'Continuación de mi formación académica en tecnología, en línea con la Tecnicatura. Inicio previsto en 2027.',
-                year: '2027 – 2028 (previsto)'
+                    'Continuación de mi formación académica en tecnología, sobre la base de la Tecnicatura. De marzo de 2027 a julio de 2028.',
+                year: '2027 – 2028'
             },
             {
                 title: 'Diplomatura en Transformación Digital',
