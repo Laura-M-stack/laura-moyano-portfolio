@@ -28,7 +28,7 @@ export const Contact: React.FC = () => {
         <span aria-hidden="true">→</span>
       </a>
       <p className="contact-alt">
-        {c.orEmail} <a href={email}>{c.emailSubtitle}</a>
+        {c.orEmail} <a href={email}>{c.emailLink}</a>
       </p>
 
       <ul className="contact-links">
