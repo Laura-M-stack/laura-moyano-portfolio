@@ -20,7 +20,7 @@ export const translations = {
             lede: 'Before I started coding I worked in entrepreneurship, logistics and customer service. Today I put that experience into building software end to end — from architecture to interface — with React, TypeScript and UX design.',
             facts: [
                 { label: 'Recent work', value: 'Freelance QA for Liga del Rey (Uruguay) · Website and store for Rancho Linz' },
-                { label: 'Shipped', value: 'Turnis and six desktop apps for the home, sold on Mercado Libre' },
+                { label: 'Shipped', value: 'Turnos en Orden and six desktop apps for the home, sold on Mercado Libre' },
                 { label: 'Studies', value: 'Technician degree (UNER) · Bachelor\'s (UNICABA)' }
             ],
             ctaProjects: 'See projects',
@@ -210,8 +210,8 @@ export const translations = {
                 description:
                     'Six desktop apps I designed, built and sell on Mercado Libre: a planner, a household budget, a recipe book with weekly menus, and record books for pets, the car and the home. One shared foundation: local data with no internet, 11 palettes with dark mode, automatic backups, undo, a 14-day trial and Ed25519-signed licenses that activate offline.'
             },
-            'turnis': {
-                name: 'Turnis — Appointment Manager App',
+            'turnos-en-orden': {
+                name: 'Turnos en Orden — Appointment Manager App',
                 role: 'Full Stack Developer & Product Designer',
                 description:
                     'Windows desktop app to manage appointments, clients and professionals — offline, no subscriptions, data stored locally. Built for independent professionals and small businesses.'
@@ -403,7 +403,7 @@ export const translations = {
             lede: 'Antes de programar trabajé en emprendimientos, logística y atención al cliente. Hoy uso esa experiencia para construir software de punta a punta —de la arquitectura a la interfaz— con React, TypeScript y diseño UX.',
             facts: [
                 { label: 'Reciente', value: 'QA freelance para Liga del Rey (Uruguay) · Sitio y tienda para Rancho Linz' },
-                { label: 'Lanzado', value: 'Turnis y seis apps de escritorio para el hogar, a la venta en Mercado Libre' },
+                { label: 'Lanzado', value: 'Turnos en Orden y seis apps de escritorio para el hogar, a la venta en Mercado Libre' },
                 { label: 'Formación', value: 'Tecnicatura (UNER) · Licenciatura (UNICABA)' }
             ],
             ctaProjects: 'Ver proyectos',
@@ -593,8 +593,8 @@ export const translations = {
                 description:
                     'Seis apps de escritorio que diseñé, programé y vendo en Mercado Libre: planner, presupuesto del hogar, recetario con menú semanal y libretas para mascotas, el auto y la casa. Comparten una base: datos locales sin internet, 11 paletas con modo oscuro, copias automáticas, deshacer, prueba de 14 días y licencias firmadas con Ed25519 que se activan sin conexión.'
             },
-            'turnis': {
-                name: 'Turnis — Gestionador de turnos',
+            'turnos-en-orden': {
+                name: 'Turnos en Orden — Agenda para pymes y profesionales',
                 role: 'Desarrolladora Full Stack & Diseñadora de Producto',
                 description:
                     'App de escritorio para Windows para gestionar turnos, clientes y profesionales — sin internet, sin suscripciones, datos locales. Pensada para profesionales independientes y pequeños negocios.'

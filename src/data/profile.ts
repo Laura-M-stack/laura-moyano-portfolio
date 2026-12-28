@@ -201,9 +201,9 @@ export const projects: ProjectEntry[] = [
     tech: ['Tauri 2', 'React', 'TypeScript', 'Rust', 'Vitest']
   },
   {
-    id: 'turnis',
+    id: 'turnos-en-orden',
     link: 'https://turnisapp.com',
-    image: 'projects/turnis.webp',
+    image: 'projects/turnos-en-orden.webp',
     tech: ['Tauri', 'React', 'TypeScript', 'SQLite']
   },
   {
