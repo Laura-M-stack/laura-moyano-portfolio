@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { Section } from '../components/Section';
-import { projects } from '../data/profile';
+import { visibleProjects as projects } from '../data/profile';
 import { TagList } from '../components/Tag';
 import { useLanguage } from '../context/LanguageContext';
 import { translations } from '../i18n';

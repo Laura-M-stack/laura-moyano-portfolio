@@ -71,6 +71,11 @@ export interface ProjectEntry {
   link: string;
   image: string;
   tech: string[];
+  /**
+   * The demo isn't online yet: the project stays out of the site so it never shows a broken link.
+   * Once the demo is live at `link`, delete this line, run `npm run build` and commit docs/.
+   */
+  unpublished?: true;
 }
 
 export const projects: ProjectEntry[] = [
@@ -85,6 +90,27 @@ export const projects: ProjectEntry[] = [
     link: 'https://laura-m-stack.github.io/lenga/',
     image: 'projects/lenga.webp',
     tech: ['HTML5', 'CSS3', 'JavaScript', 'SVG', 'Canvas', 'GitHub Actions']
+  },
+  {
+    id: 'fanal',
+    link: 'https://laura-m-stack.github.io/fanal/',
+    image: 'projects/fanal.webp',
+    tech: ['React', 'TypeScript', 'Vite', 'Vitest', 'Testing Library'],
+    unpublished: true
+  },
+  {
+    id: 'polea',
+    link: 'https://laura-m-stack.github.io/polea/',
+    image: 'projects/polea.webp',
+    tech: ['Astro', 'TypeScript', 'Vitest'],
+    unpublished: true
+  },
+  {
+    id: 'quillay',
+    link: 'https://laura-m-stack.github.io/quillay/',
+    image: 'projects/quillay.webp',
+    tech: ['Astro', 'TypeScript', 'Vitest'],
+    unpublished: true
   },
   {
     id: 'bar-meridiano',
@@ -109,6 +135,27 @@ export const projects: ProjectEntry[] = [
     link: 'https://rancholinz.com.ar',
     image: 'projects/rancho-linz.webp',
     tech: ['HTML5', 'CSS3', 'JavaScript', 'SEO', 'Tiendanube']
+  },
+  {
+    id: 'ralenti',
+    link: 'https://laura-m-stack.github.io/ralenti/',
+    image: 'projects/ralenti.webp',
+    tech: ['React', 'TypeScript', 'Vite', 'Vitest', 'Testing Library'],
+    unpublished: true
+  },
+  {
+    id: 'renglon',
+    link: 'https://laura-m-stack.github.io/renglon/',
+    image: 'projects/renglon.webp',
+    tech: ['Astro', 'TypeScript', 'Vitest'],
+    unpublished: true
+  },
+  {
+    id: 'glosa',
+    link: 'https://laura-m-stack.github.io/glosa/',
+    image: 'projects/glosa.webp',
+    tech: ['Astro', 'TypeScript', 'Vitest'],
+    unpublished: true
   },
   {
     id: 'ruido-sur',
@@ -213,6 +260,9 @@ export const projects: ProjectEntry[] = [
     tech: ['Svelte 5', 'TypeScript', 'Vite', 'Vitest']
   }
 ];
+
+/** Projects shown on the site: everything except demos that aren't online yet. */
+export const visibleProjects: ProjectEntry[] = projects.filter((project) => !project.unpublished);
 
 export interface TalkEntry {
   id: string;
