@@ -324,6 +324,42 @@ export const translations = {
                 description:
                     'Site for fictional mountain cabins in Patagonia whose hero is a full-scene parallax: four landscape layers drawn in code zoom at different speeds while the same scroll turns the day from dawn to night, with the sun, moon, stars and the cabin lights. Each layer is rendered once per time of day and the scroll only moves and blends those images, so it stays smooth on phones. It also quotes stays night by night according to the season, with minimum stays, discounts, extras and deposit, suggests the next free dates and shows 60 days of availability. Plain HTML, CSS and JavaScript with no dependencies, covered by 58 tests on the native Node runner.'
             },
+            'fanal': {
+                name: 'Fanal — Event Venue',
+                role: 'Designer & Front End Developer',
+                description:
+                    'Landing page and management panel for a fictional event venue, with translucent glass panels over night-time photos. It shows which dates are free by space and time slot, quotes live by day, guest count, menu and extras, and holds a date for 72 hours with a code. In the panel, the venue sees holds about to expire, records deposits and payments without overcharging, and builds each event\'s timeline. Data stays in the browser. Built with React and TypeScript; the booking and pricing logic is covered by 29 tests.'
+            },
+            'polea': {
+                name: 'Polea — Strength Studio',
+                role: 'Designer & Front End Developer',
+                description:
+                    'Sporty landing page in lime and charcoal with hard shadows for a fictional strength-training studio: a schedule for the next 7 days in Buenos Aires time with spots per class, a trial-class booking that closes 2 hours before, allows one per email and can be added to the calendar, and a plan calculator with the price per month and per class. Built with Astro and TypeScript; the schedule and booking logic is covered by 31 unit tests.'
+            },
+            'quillay': {
+                name: 'Quillay — Health Center',
+                role: 'Designer & Front End Developer',
+                description:
+                    'Calm, organic 11-page site for a fictional health center. Online appointments in four steps (specialty, professional, day and time, details) across the next 21 days, with a booking code and a calendar file; appointments can be cancelled or changed later. A coverage finder tells whether a health plan covers the visit, with a co-payment or a refund, and each professional shows their next free slot. Built with Astro and TypeScript; the scheduling and coverage logic is covered by 39 unit tests.'
+            },
+            'ralenti': {
+                name: 'Ralentí — Auto Repair Shop',
+                role: 'Designer & Front End Developer',
+                description:
+                    'Landing page with an inquiry assistant and a management panel for a fictional auto repair shop, in an industrial style. The assistant answers questions about opening hours, prices and warranty, books appointments against the shop\'s schedule, reports a car\'s status by licence plate and lets the customer approve the quote; when it doesn\'t understand, it hands the conversation to a person. In the panel, the shop sees how many inquiries the assistant solved, moves work orders through each stage, answers pending conversations and edits the assistant\'s replies without code. Simulated in the browser, with 39 tests; the assistant is a pure function ready to be connected to WhatsApp.'
+            },
+            'renglon': {
+                name: 'Renglón — Accounting Firm',
+                role: 'Designer & Front End Developer',
+                description:
+                    'Swiss-style bento landing page for a fictional accounting firm, with an assistant that handles inquiries: it asks what the person needs, their activity and revenue, recommends a plan, scores the lead from 0 to 100 and books a call in a free slot or hands it to a person. Everything lands in an inbox for the firm, sorted by score, with notes, statuses and CSV export. The conversation is a tested function with no per-message cost, designed to be connected to WhatsApp. Built with Astro and TypeScript, with 34 tests.'
+            },
+            'glosa': {
+                name: 'Glosa — Language School',
+                role: 'Designer & Front End Developer',
+                description:
+                    'Bauhaus-style landing page for a fictional language school, with an assistant that runs an adaptive level test in English or Portuguese, recommends a group by format and schedule, and books the trial class with a code. It answers side questions without losing the step the person was on and passes the front desk a summary of the conversation. The assistant runs on rules in the browser, so it answers instantly and at no cost per message. Built with Astro and TypeScript, with 34 tests.'
+            },
             'atrio': {
                 name: 'Atrio — Residential Development',
                 role: 'Designer & Front End Developer',
@@ -706,6 +742,42 @@ export const translations = {
                 role: 'Diseñadora y Desarrolladora Front End',
                 description:
                     'Sitio para unas cabañas de montaña ficticias en la Patagonia, cuyo hero es un parallax de escena completa: cuatro capas de paisaje dibujadas con código crecen a distinta velocidad mientras el mismo scroll lleva el día del alba a la noche, con sol, luna, estrellas y las luces de la cabaña. Cada capa se dibuja una sola vez por momento del día y el scroll solo mueve y funde esas imágenes, así que va fluido también en el celular. Además cotiza la estadía noche por noche según la temporada, con estadía mínima, descuentos, extras y seña, sugiere las próximas fechas libres y muestra la ocupación de 60 días. HTML, CSS y JavaScript puros, sin dependencias, con 58 tests sobre el runner nativo de Node.'
+            },
+            'fanal': {
+                name: 'Fanal — Salón de eventos',
+                role: 'Diseñadora y Desarrolladora Front End',
+                description:
+                    'Landing y panel de gestión para un salón de eventos ficticio, con paneles de vidrio translúcido sobre fotos nocturnas. Muestra qué fechas están libres por espacio y horario, cotiza en vivo según el día, la cantidad de invitados, el menú y los extras, y aparta una fecha por 72 horas con un código. En el panel, el salón ve las fechas apartadas que están por vencer, registra anticipos y pagos sin cobrar de más y arma el cronograma de cada evento. Los datos quedan en el navegador. Hechos con React y TypeScript; la lógica de reservas y precios tiene 29 tests.'
+            },
+            'polea': {
+                name: 'Polea — Estudio de fuerza',
+                role: 'Diseñadora y Desarrolladora Front End',
+                description:
+                    'Landing deportiva en lima y carbón, con sombras duras, para un estudio de entrenamiento de fuerza ficticio: horarios de los próximos 7 días en hora de Buenos Aires con cupos por clase, reserva de clase de prueba que cierra 2 horas antes, acepta una sola por email y se agrega al calendario, y una calculadora de planes con el valor por mes y por clase. Hecha en Astro y TypeScript; la lógica de horarios y reservas tiene 31 tests unitarios.'
+            },
+            'quillay': {
+                name: 'Quillay — Centro de salud',
+                role: 'Diseñadora y Desarrolladora Front End',
+                description:
+                    'Sitio de 11 páginas, sereno y orgánico, para un centro de salud ficticio. Citas en línea en cuatro pasos (especialidad, profesional, día y hora, datos) con los próximos 21 días, código de cita y archivo para el calendario; después se pueden cancelar o cambiar. Un buscador de coberturas médicas dice si el plan cubre la consulta, con copago o con reembolso, y cada profesional muestra su próxima cita libre. Hecho con Astro y TypeScript; la lógica de agenda y coberturas tiene 39 tests unitarios.'
+            },
+            'ralenti': {
+                name: 'Ralentí — Taller mecánico',
+                role: 'Diseñadora y Desarrolladora Front End',
+                description:
+                    'Landing con asistente de consultas y panel de gestión para un taller mecánico ficticio, en estilo industrial. El asistente responde horarios, precios y garantía, da citas según la agenda del taller, informa el estado del auto por la matrícula y permite aprobar el presupuesto; si no entiende, pasa la conversación a una persona. En el panel, el taller ve cuántas consultas resolvió el asistente, avanza las órdenes por etapa, responde las conversaciones pendientes y edita las respuestas sin programar. Simulado en el navegador, con 39 tests; el asistente es una función pura lista para conectarse a WhatsApp.'
+            },
+            'renglon': {
+                name: 'Renglón — Estudio contable',
+                role: 'Diseñadora y Desarrolladora Front End',
+                description:
+                    'Landing suiza con grilla bento para un estudio contable ficticio, con un asistente que atiende consultas: pregunta qué necesita la persona, su actividad y cuánto factura, recomienda un plan, califica la consulta de 0 a 100 y agenda una llamada en un horario libre o la pasa a una persona. Todo queda en una bandeja para el estudio, ordenada por puntaje, con notas, estados y exportación a CSV. La conversación es una función con tests y sin costo por mensaje, pensada para conectarse a WhatsApp. Hecha en Astro y TypeScript, con 34 tests.'
+            },
+            'glosa': {
+                name: 'Glosa — Instituto de idiomas',
+                role: 'Diseñadora y Desarrolladora Front End',
+                description:
+                    'Landing de estilo Bauhaus para un instituto de idiomas ficticio, con un asistente que toma una prueba de nivel adaptativa de inglés o portugués, recomienda un grupo según la modalidad y el horario, y reserva la clase de prueba con un código. Responde preguntas sueltas sin perder el paso en el que estaba la persona y pasa a la secretaría un resumen de lo hablado. El asistente funciona con reglas en el navegador, así que responde al instante y sin costo por mensaje. Hecha en Astro y TypeScript, con 34 tests.'
             },
             'atrio': {
                 name: 'Atrio — Desarrollo inmobiliario',
